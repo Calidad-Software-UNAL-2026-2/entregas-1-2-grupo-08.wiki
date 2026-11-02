@@ -24,5 +24,6 @@ El sistema muestra un mapa visual del lugar del evento en el que se distinguen l
 ### Requisito de calidad asociado
 *Usabilidad:* El mapa debe reflejar los cambios de disponibilidad y el 100 % de los asientos no disponibles debe mostrar la etiqueta además del color.
 
-Justificación de la decisión
+
+### Justificación de la decisión
 El enunciado señala la falta de transparencia en la disponibilidad de asientos como una de las principales problemáticas, La etiqueta, además del color, responde a las pautas de accesibilidad WCAG 2.1 exigidas. El mapa permite al usuario ver de inmediato la disponibilidad y elegir con confianza y tranquilidad durante este margen de tiempo (ver extensión 1).
