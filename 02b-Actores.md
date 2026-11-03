@@ -6,7 +6,7 @@ y de la extensión del Paso 1._
 | Actor/Rol | Descripción | Mencionado explícitamente / Inferido |
 |---|---|---|
 | Usuario comprador | Persona registrada que busca eventos y compra entradas desde la app, ya sea al organizador o a otro usuario en reventa (Extensión 3). |  Explicito |
-| Usuario vendedor | Usuario que publica para reventa una entrada que no va a utilizar.  | Enunciado |
+| Usuario vendedor | Usuario que publica para reventa una entrada que no va a utilizar.  | Explicito |
 | Organizador de eventos | Entidad que publica eventos y busca maximizar sus ventas. También define el mapa de asientos del lugar del evento (Extensión 2). | Explicito |
 | Administrador de la plataforma | Gestiona eventos, verifica ventas y responde consultas de usuarios desde el panel de control. | Explicito |
 | Empresas de tecnología | Colaboran en el desarrollo de la plataforma. | Explicito |
