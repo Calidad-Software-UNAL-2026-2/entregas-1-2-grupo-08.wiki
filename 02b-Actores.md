@@ -13,3 +13,4 @@ y de la extensión del Paso 1._
 | Pasarela de pago | Sistema externo que procesa los pagos y confirma o rechaza cada transacción (Extensión 1). | Explicito |
 | Servicio de notificaciones | Sistema externo que envía las alertas sobre eventos próximos | Inferido |
 | Usuario con discapacidad | Usuario que necesita una interfaz accesible (WCAG 2.1) (Extensión 2). | Inferido |
+| Personal de ingreso al evento | Escanea y valida el QR de las boletas en la entrada del evento (Extensión 3). | Inferido |
