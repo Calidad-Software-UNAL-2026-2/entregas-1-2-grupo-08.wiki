@@ -7,8 +7,8 @@
 ## Extensión 1 — Reserva temporal de asientos
 
 ### Funcionalidad adicional propuesta por el equipo
-Cuando un usuario selecciona uno o varios asientos e inicia el proceso de compra, el sistema los reserva a su nombre durante un periodo de tiempo aproximado de 10 minutos. Mientras dure la reserva, ningún otro usuario puede seleccionar/comprar los asientos. Si la compra no se completa dentro de ese tiempo, la reserva expira (sesión de compra) y los asientos vuelven a estar disponibles y desbloqueados.
-Si el usuario está en medio del pago cuando vence la reserva (y el pago no se ha completado). Se reinicia la sesión $\rightarrow$ pago no completado
+Cuando un usuario selecciona uno o varios asientos e inicia el proceso de compra, el sistema los reserva a su nombre durante 10 minutos. Mientras dure la reserva, ningún otro usuario puede seleccionar/comprar los asientos. Si la compra no se completa dentro de ese tiempo, la reserva expira (sesión de compra) y los asientos vuelven a estar disponibles.
+Si la reserva vence mientras la pasarela de pago está procesando una transacción, el sistema espera la respuesta de la pasarela antes de liberar los asientos. Si el pago se confirma, la compra es válida, si es rechazado o no se confirma, los asientos se liberan y no se realiza ningún cobro.
 ### Requisito de calidad asociado
 *Fiabilidad:* el sistema debe registrar 0 casos de doble venta, es decir ningún  asiento puede venderse a más de un usuario.
 ### Justificación de la decisión
