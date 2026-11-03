@@ -5,10 +5,11 @@ y de la extensión del Paso 1._
 
 | Actor/Rol | Descripción | Mencionado explícitamente / Inferido |
 |---|---|---|
-| Usuario comprador | Persona registrada que busca eventos y compra entradas desde la app. |  Enunciado |
-| Usuario vendedor | Usuario que publica para reventa una entrada que no va a utilizar. | Enunciado |
-| Organizador de eventos | Entidad que publica eventos y busca maximizar sus ventas. | Enunciado |
-| Administrador de la plataforma | Gestiona eventos, verifica ventas y responde consultas de usuarios desde el panel de control. | Enunciado |
-| Empresas de tecnología | Colaboran en el desarrollo de la plataforma. | Enunciado |
-| Pasarela de pago | Sistema externo que procesa los pagos. | Enunciado |
-| Servicio de notificaciones | Sistema externo que envía las alertas sobre eventos próximos | Enunciado |
+| Usuario comprador | Persona registrada que busca eventos y compra entradas desde la app, ya sea al organizador o a otro usuario en reventa (Extensión 3). |  Explicito |
+| Usuario vendedor | Usuario que publica para reventa una entrada que no va a utilizar.  | Enunciado |
+| Organizador de eventos | Entidad que publica eventos y busca maximizar sus ventas. También define el mapa de asientos del lugar del evento (Extensión 2). | Explicito |
+| Administrador de la plataforma | Gestiona eventos, verifica ventas y responde consultas de usuarios desde el panel de control. | Explicito |
+| Empresas de tecnología | Colaboran en el desarrollo de la plataforma. | Explicito |
+| Pasarela de pago | Sistema externo que procesa los pagos y confirma o rechaza cada transacción (Extensión 1). | Explicito |
+| Servicio de notificaciones | Sistema externo que envía las alertas sobre eventos próximos | Inferido |
+| Usuario con discapacidad | Usuario que necesita una interfaz accesible (WCAG 2.1) (Extensión 2). | Inferido |
