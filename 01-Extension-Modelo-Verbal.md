@@ -22,7 +22,7 @@ Evita que dos usuarios intenten comprar la misma boleta al mismo tiempo. La rese
 El sistema muestra un mapa visual del lugar del evento en el que se distinguen los asientos disponibles de los no disponibles, diferenciados por color y por una etiqueta. El usuario puede seleccionar directamente sobre el mapa el asiento que desea comprar. Cuando el evento no cuenta con asientos numerados, el sistema no muestra el mapa y presenta únicamente la cantidad de boletas disponibles.
 
 ### Requisito de calidad asociado
-*Usabilidad:* El mapa debe reflejar los cambios de disponibilidad y el 100 % de los asientos no disponibles debe mostrar la etiqueta además del color.
+*Usabilidad:* Al menos el 90% de los usuarios de prueba debe poder seleccionar un asiento en el mapa sin ayuda en menos de 30 segundos y el 100 % de los asientos no disponibles debe mostrar la etiqueta además del color.
 
 
 ### Justificación de la decisión
