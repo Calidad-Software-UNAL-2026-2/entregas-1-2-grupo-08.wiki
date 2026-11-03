@@ -10,7 +10,7 @@
 Cuando un usuario selecciona uno o varios asientos e inicia el proceso de compra, el sistema los reserva a su nombre durante un periodo de tiempo aproximado de 10 minutos. Mientras dure la reserva, ningún otro usuario puede seleccionar/comprar los asientos. Si la compra no se completa dentro de ese tiempo, la reserva expira (sesión de compra) y los asientos vuelven a estar disponibles y desbloqueados.
 Si el usuario está en medio del pago cuando vence la reserva (y el pago no se ha completado). Se reinicia la sesión $\rightarrow$ pago no completado
 ### Requisito de calidad asociado
-*Fiabilidad:* el sistema no debe permitir, con 0 casos de doble venta, la venta de un mismo asiento a más de un usuario.
+*Fiabilidad:* el sistema debe registrar 0 casos de doble venta, es decir ningún  asiento puede venderse a más de un usuario.
 ### Justificación de la decisión
 Evita que dos usuarios intenten comprar la misma boleta al mismo tiempo. La reserva crea un margen de tiempo exclusivo para que cada comprador finalice su compra.
 
