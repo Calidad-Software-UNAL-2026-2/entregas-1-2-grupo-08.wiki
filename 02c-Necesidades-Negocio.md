@@ -2,6 +2,8 @@
 
 _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 
+Comprar entradas para eventos es complicado y frustrante (largas colas, falta de transparencia en la disponibilidad de asientos y dificultad para comparar precios), y la reventa entre usuarios no ofrece garantías contra el fraude ni la doble venta.
+
 | ID  | Necesidad                    |
 | :-- | :--------------------------- |
 | N-1 | Simplificar la compra y la venta de entradas mediante una aplicación móvil rápida y segura |
