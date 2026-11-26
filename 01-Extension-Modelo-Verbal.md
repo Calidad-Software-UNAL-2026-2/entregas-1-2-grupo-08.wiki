@@ -64,5 +64,5 @@ El enunciado incluye registro, inicio de sesión y autenticación de dos factore
 - Se entiende que la venta de entradas no utilizadas ocurre entre usuarios registrados dentro de la plataforma, y que cada venta es la compra de una oferta publicada.  
 - Se entiende que el pago de una entrada en reventa lo cobra la plataforma al comprador mediante la pasarela de pago, y que la misma pasarela transfiere el dinero al vendedor según sus datos de vendedor.  
 - Se entiende que los organizadores de eventos son usuarios de la plataforma que publican sus propios eventos, definen el mapa de asientos y el número máximo de entradas por cuenta, y que el administrador los gestiona y verifica desde el panel de control.  
-- Se identifica al personal de control de acceso del evento como un actor adicional que valida las entradas al ingreso escaneando el código QR con la cámara de la misma aplicación móvil
+- Se identifica al personal de control de acceso del evento como un actor adicional que valida las entradas al ingreso escaneando el código QR con la cámara de la misma aplicación móvil.
 
