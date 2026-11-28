@@ -2,7 +2,7 @@
 
 _El porqué de alto nivel del proyecto: qué problema de negocio resuelve._
 
-<p>Comprar entradas para eventos es complicado y frustrante: hay largas colas, falta transparencia en la disponibilidad de asientos y es difícil comparar precios (La comparación de precios queda fuera del alcance del equipo, se excluye). Además, se identificó que la reventa entre usuarios, sin controles, expone al fraude y a la doble venta de una misma entrada (Extensiones 1 y 3).</p>
+<p>Comprar entradas para eventos es complicado y frustrante: hay largas colas, falta transparencia en la disponibilidad de asientos y es difícil comparar precios. La comparación de precios queda fuera del alcance del equipo. Además, se identificó que la reventa entre usuarios, sin controles, expone al fraude y a la doble venta de una misma entrada (Extensiones 1 y 3).</p>
 
 ID | Necesidad
 -- | --
