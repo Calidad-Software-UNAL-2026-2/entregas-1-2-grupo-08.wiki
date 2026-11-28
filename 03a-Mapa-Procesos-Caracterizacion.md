@@ -24,9 +24,9 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 | Tipo de proceso | Cantidad | ¿Por qué se seleccionan para nuestro proyecto TicketGo? |
 |---|---|---|
-| Estratégico | 4 | Planifica el trabajo y da seguimiento al avance del proyecto |
-| De apoyo | 5 | Gestiona los riesgos y cambios, mide los resultados y asegura la calidad | 
-| Clave / misional | 12 | Cubre el ciclo de vida de la aplicación, desde la identificación de las necesidades de los interesados hasta la operación y el mantenimiento |
+| Estratégico | 4 | Establece los compromisos con el cliente, define los objetivos de calidad, planifica el trabajo y controla su avance |
+| De apoyo | 5 | Gestiona los riesgos y cambios, mide los resultados, asegura la calidad y prove la infraestructura| 
+| Clave / misional | 12 | Cubre el ciclo de vida de la aplicación, desde el análisis del negocio hasta la operación y el mantenimiento |
 
 
 
@@ -72,7 +72,7 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 - **Actividades (6.3.1.3)**
   1. Identificar dependencias entre reservas, pagos y reventa
   2. Estimar esfuerzo, duración y recursos, y asignar responsables
-  3. Definir los  y sus evidencias, como las pruebas de pago confirmado y rechazado.
+  3. Definir las metas  y sus evidencias, como las pruebas de pago confirmado y rechazado.
 - **Salidas:** EDT, cronograma, asignación de responsables y estimaciones de esfuerzo y costo.
 - **Recursos:** Equipo del proyecto y GitHub.
 
