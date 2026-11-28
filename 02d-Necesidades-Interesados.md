@@ -7,7 +7,7 @@ cada actor para que se cumpla la necesidad de negocio._
 Interesado | Necesidad | Relacionada con (necesidad de negocio)
 -- | -- | --
 Usuario final | Encontrar eventos fácilmente por categoría y ubicación, y comprar de forma rápida | N-1
-Usuario final | Registrarse e iniciar sesión de forma sencilla | N-1, N-5
+Usuario final | Registrarse e iniciar sesión de forma sencilla | N-1, N-5, N-7
 Usuario final | Ver de inmediato qué asientos están disponibles y elegir uno con confianza | N-2
 Usuario final | Tener el asiento asegurado mientras completa el pago, también en reventa | N-2, N-4
 Usuario final | Pagar de forma segura y que no se les cobre si la compra falla | N-1, N-7
