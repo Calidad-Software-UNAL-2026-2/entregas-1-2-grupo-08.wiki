@@ -36,11 +36,10 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 
 
-#### Proceso: Suministro (6.1.2)
-
-- **Tipo** — Estratégico.
-- **Justificación** — El equipo es el proveedor de la plataforma TicketGo. Si se gana el proyecto, este proceso permite acordar qué se entregará al cliente y cómo se comprobará su aceptación.
-- **Entradas** — Enunciado (modelo verbal), sus extensiones, alcance propuesto, requisitos documentados y restricciones de plazo y recursos.
+#### **Proceso: Suministro (6.1.2)**
+- **Tipo:** Estratégico.
+- **Justificación:**  El equipo es el proveedor de la plataforma TicketGo. Si se gana el proyecto, este proceso permite acordar qué se entregará al cliente y cómo se comprobará su aceptación.
+- **Entradas:** Enunciado (modelo verbal), sus extensiones, alcance propuesto, requisitos documentados y restricciones de plazo y recursos.
 - **Actividades (6.1.2.3)**
   1. Evaluar la viabilidad de TicketGo y preparar la propuesta con alcance, entregables, metas y riesgos.
   2. Si se gana el proyecto, acordar con el cliente las responsabilidades y las evidencias de aceptación, como la invalidación del QR anterior tras una reventa
@@ -51,8 +50,7 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 
 
-#### Proceso: Gestión de la calidad (6.2.5)
-
+#### Proceso: **Gestión de la calidad (6.2.5)**
 - **Tipo** — Estratégico.
 - **Justificación:**  TicketGo tiene objetivos de calidad que deben orientar las decisiones de desarrollo y entrega. Entre ellos están la disponibilidad durante picos de demanda, la prevención de la doble venta y el rechazo de entradas duplicadas en el ingreso
 - **Entradas** — Necesidades del negocio, requisitos no funcionales, riesgos prioritarios y resultados de medición y revisión.
@@ -67,7 +65,7 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 
 
-#### Proceso: Planificación del proyecto (6.3.1)
+#### **Proceso: Planificación del proyecto (6.3.1)**
 - **Tipo:** Estratégico.
 - **Justificación:**  Se prevé seis meses de desarrollo. El trabajo debe organizarse de acuerdo con la disponibilidad del equipo y las dependencias entre módulos.
 - **Entradas:** Alcance, requisitos por módulo, plazo previsto, riesgos y disponibilidad del equipo del proyecto.
@@ -80,8 +78,7 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 
 
-#### Proceso: Evaluación y control del proyecto (6.3.2)
-
+#### **Proceso: Evaluación y control del proyecto (6.3.2)**
 - **Tipo:**  Estratégico.
 - **Justificación:**  Un retraso en reservas o pagos puede afectar la integración, la verificación y la entrega de la reventa.
 - **Entradas:**  Plan, metas, estado de las actividades, resultados de revisión y bloqueos.
@@ -103,7 +100,6 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 ### 3.2 Procesos de apoyo
 
 #### **Proceso: Gestión de la infraestructura (6.2.2)**
-
 - **Tipo:** De apoyo.
 - **Justificación:** El enunciado contempla bases de datos SQL y servicios en la nube. Las pruebas de carga y de ingreso con QR también requieren entornos y dispositivos adecuados.
 - **Entradas:** Requisitos de escalabilidad y disponibilidad, especificaciones de interfaces y necesidades de desarrollo, pruebas y operación.
@@ -111,9 +107,21 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
   1. Identificar los entornos, la base de datos, los servicios externos y los dispositivos necesarios
   2. Preparar un entorno aislado para probar reservas simultáneas
   3. Revisar la disponibilidad y ajustar la capacidad según los resultados de las pruebas de carga
-- **Salidas:** Entornos disponibles, recursos identificados y configuración documentada.
+- **Salidas:** Entornos disponibles, recursos identificados y configuración.
 - **Recursos:**  Infraestructura en la nube, base de datos SQL, dispositivos móviles y herramientas de monitoreo y pruebas.
 
+
+
+#### **Proceso: Gestión de riesgos (6.3.4)**
+- **Tipo:** De apoyo.
+- **Justificación:**La doble venta, el uso de un QR ya invalido y las fallas de la pasarela pueden afectar al comprador, al revendedor y al organizador de eventos.
+- **Entradas:** Requisitos, reglas de reserva y reventa, interfaces externas y alta demanda/trafico.
+- **Actividades (6.3.4.3)**
+  1. Identificar causas y consecuencias de riesgos como liberar una entrada mientras se procesa su pago
+  2. Valorar probabilidad e impacto, priorizar los riesgos y asignar responsables de su tratamiento
+  3. Comprobar con pruebas si las medidas funcionan y actualizar el registro de riesgos
+- **Salidas:** Registro de riesgos, valoración, responsables, acciones y evidencias de seguimiento.
+- **Recursos:** GitHub Issues, escenarios de prueba.
 
 
 
