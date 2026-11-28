@@ -97,6 +97,11 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 
 
+
+
+
+
+
 ### 3.2 Procesos de apoyo
 
 #### **Proceso: Gestión de la infraestructura (6.2.2)**
@@ -125,10 +130,41 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 
 
+#### **Proceso: Gestión de la configuración (6.3.5) **
+- **Tipo:** De apoyo.
+- **Justificación:**: Una regla puede aparecer en la wiki, los requisitos, el diseño y las pruebas. Controlar sus versiones permite identificar qué comportamiento corresponde a cada entrega del proyecto.
+- **Entradas:** Documentos, requisitos, diseño, código, pruebas y solicitudes de cambio.
+- **Actividades (6.3.5.3)**
+  1. Identificar los documentos, el código y las pruebas que corresponden a cada versión
+  2. Evaluar y registrar el impacto de los cambios. Un cambio en el vencimiento de la reserva afecta a reservas, pagos y sus pruebas
+  3. Comprobar que la entrega corresponda a las versiones revisadas y registrar los cambios
+- **Salidas:** Versiones identificadas, historial de cambios y trazabilidad entre requisitos, código y pruebas.
+- **Recursos** — Github, wiki y issues de GitHub.
 
 
+#### **Proceso: Medición (6.3.7)**
+- **Tipo:** De apoyo.
+- **Justificación:** Los requisitos de disponibilidad, rendimiento y suceso exitoso de los pagos fijan objetivos que deben comprobarse con datos
+- **Entradas:** Requisitos no funcionales, sus umbrales, resultados de prueba y registros de operación.
+- **Actividades (6.3.7.3)**
+  1. Definir los datos, la fuente y el periodo de observación para cada medida
+  2. Recopilar y revisar los datos, para pagos distinguir el primer intento de cada compra de sus reintentos
+  3. Comparar los resultados con los umbrales y registrar las desviaciones y sus condiciones de medición.
+- **Salidas:** Resultados de medición, comparación con umbrales y desviaciones registradas
+- **Recursos:** Registros de la aplicación, herramientas de pruebas de carga y hojas de resultados
+- **Trazabilidad:** [RNF-04] Disponibilidad en horas pico y [RNF-15] Transacciones de pago exitosas en el primer intento
 
 
+#### **Proceso: Aseguramiento de la calidad (6.3.8)**
+- **Tipo:** De apoyo.
+- **Justificación:**  La revisión de los entregables y de la forma en que se elaboran ayuda a detectar inconsistencias antes de que afecten el diseño, el código o enlas pruebas
+- **Entradas:** Requisitos, criterios de aceptación, procedimientos, entregables y evidencia de revisión
+- **Actividades (6.3.8.3)**
+  1. Definir los entregables, los responsables y las evidencias de revisión
+  2. Comprobar que se aplicaron los procedimientos acordados, por ejemplo, rastrear la invalidación del QR anterior desde el requisito hasta su caso de prueba
+  3. Registrar los hallazgos y comprobar las correcciones antes de cerrar la revisión
+- **Salidas:** Registros/informes de revisión, hallazgos y evidencias de corrección
+- **Recursos:** Revisión entre integrantes del equipo, listas de verificación, criterios de aceptación, wiki e issues
 
 
 
@@ -142,9 +178,106 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 ### 3.3 Procesos clave / misionales
 
+#### **Proceso: Análisis del negocio (6.4.1)**
+- **Tipo:** Clave o misional.
+- **Justificación:**  La propuesta debe explicar qué problema resuelve TicketGo y por qué su alcance responde a las necesidades del negocio
+- **Entradas:** Enunciado (Modelo verbal), extensión del modelo verbal y necesidades registradas en el paso 2(necesidades del negocio)
+- **Actividades (6.4.1.3)**
+  1. Precisar los problemas de las filas, la falta de visibilidad del inventario y el fraude en la reventa
+  2. Relacionar esos problemas con la compra móvil, el mapa de asientos, la reserva y la transferencia segura
+  3. Justificar el alcance a partir de las necesidades documentadas, incluida la exclusión de la comparación de precios.
+- **Salidas:** Problema de negocio definido, capacidades esperadas y justificación del alcance propuesto.
+- **Recursos:**  Enunciado, modelo verbal (extensiones) y necesidades del negocio del Paso 2.
+
+
+
+
+
+
+#### **Proceso: Definición de necesidades y requisitos de los interesados (6.4.2)**
+- **Tipo:**Clave o misional.
+- **Justificación:** Cada actor usa TicketGo para un fin distinto. La propuesta debe identificar qué necesita lograr y en qué condiciones.
+- **Entradas:** Necesidades del negocio, actores identificados y extensiones del modelo verbal.
+- **Actividades (6.4.2.3)**
+  1. Identificar a los interesados y describir en qué condiciones usan TicketGo
+  2. Revisar qué necesita cada actor en escenarios compartidos, como publicar, adquirir y validar una entrada revendida
+  3. Aclarar las necesidades y vincularlas con los objetivos del negocio
+- **Salidas:**Actores, escenarios de uso y necesidades de los interesados con trazabilidad.
+- **Recursos:** Paso 2: Actores, necesidades del negocio y necesidades de los interessdos.
+
+
+
+#### **Proceso: Definición de requisitos de sistema/software (6.4.3)**
+- **Tipo:** Clave o misional.
+- **Justificación:** Los módulos necesitan reglas observables y condiciones de calidad que permitan diseñar el sistema y comprobar su cumplimiento
+- **Entradas:**  Necesidades de los interesados, modelo verbal extendido, restricciones y objetivos de calidad.
+- **Actividades (§6.4.3.3)**
+  1. Obtener los requisitos funcionales, no funcionales y de interfaz, y vincularlos con su origen
+  2. Precisar las reglas observables. Al vencer los diez minutos, liberar la reserva si no hay un pago en curso. Si la pasarela sigue procesándolo, esperar el resultado definitivo.
+  3. Revisar la coherencia entre módulos y comprobar que los criterios y umbrales se puedan evaluar.
+- **Salidas:** Especificación por módulos, con criterios de aceptación, requisitos de interfaz y trazabilidad.
+- **Recursos:** GitHub Issues, registro de requisitos y paso 2 wiki requisitos de interfaz
+- **Trazabilidad:** Extensión 1, [MOD-05], [RF-19] y [RF-21].
+
+
+
+#### **Proceso: Definición de la arquitectura (6.4.4)**
+
+- **Tipo:** Clave o misional.
+- **Justificación:**  La aplicación, los servicios, la base de datos y la pasarela deben mantener información coherente sobre la disponibilidad, las compras y la propiedad de cada entrada
+- **Entradas:** Requisitos funcionales, requisitos de rendimiento, disponibilidad y seguridad, e interfaces externas
+- **Actividades (6.4.4.3)**
+  1. Identificar qué componentes controlan el inventario, reciben el resultado del pago y gestionan la reventa
+  2. Comparar alternativas con escenarios como dos solicitudes simultáneas sobre el último asiento
+  3. Documentar la alternativa elegida, sus interfaces y cómo responde a los requisitos de seguridad, disponibilidad y prevención de la doble venta
+- **Salidas:** Vistas de arquitectura, responsabilidades de los componentes, interfaces y decisiones justificadas.
+- **Recursos:** Diagramas de arquitectura, requisitos y documentación de interfaces.
+
+
+
+#### **Proceso: Definición del diseño (6.4.5)**
+- **Tipo:**  Clave o misional.
+- **Justificación:** Los desarrolladores necesitan conocer los datos, estados y reglas de cada componente antes de implementar los flujos
+- **Entradas:**  Arquitectura seleccionada, requisitos, criterios de aceptación y especificaciones de interfaz.
+- **Actividades (6.4.5.3)**
+  1. Diseñar las pantallas y los datos para eventos con asientos numerados y eventos de cupo general
+  2. Detallar los estados de reserva, pago y reventa, incluida la invalidación del QR viejo al transferir la entrada
+  3. Revisar el diseño frente a los criterios de aceptación de pagos tardíos y enlaces vencidos
+- **Salidas:**  Diseños de interfaz, modelos de datos, estados y reglas
+- **Recursos:** Prototipos, diagramas de estados, documentación y guía WCAG 2.1.
+
+
+
+
+
+#### **Proceso: Implementación (6.4.7)**
+- **Tipo:** Clave o misional.
+- **Justificación:**  Permite construir los componentes necesarios para publicar eventos, reservar, comprar, revender y controlar el ingreso.
+- **Entradas:** Diseños, requisitos priorizados y criterios de aceptación.
+- **Actividades (6.4.7.3)**
+  1. Preparar el entorno y los datos de prueba de cada componente.
+  2. Programar las reglas y comprobar por separado operaciones como descontar y restituir cupos al reservar y liberar entradas.
+  3. Corregir los defectos y registrar la versión y los resultados de prueba para integración.
+- **Salidas:** Componentes implementados, código con su versión y resultados de pruebas individuales
+- **Recursos:** Equipo del proyecto, entorno de desarrollo, repositorio Git y base de datos de pruebas
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 > Recuerde: estos procesos, además de caracterizarse aquí, deben quedar representados en `docs/mapa-procesos.md` mediante el workflow de GitHub Actions correspondiente (flujo único o paralelo, según el modelo de ciclo de vida) — ver el `README.md` del repositorio.
 
-_(pegue aquí un bloque del molde por cada proceso clave seleccionado)_
 
 ## 4. Diagrama del mapa de procesos
 
