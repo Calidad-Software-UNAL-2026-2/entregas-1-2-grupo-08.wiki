@@ -25,8 +25,8 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 | Tipo de proceso | Cantidad | ¿Por qué se seleccionan para nuestro proyecto TicketGo? |
 |---|---|---|
 | Estratégico | 4 | Planifica el trabajo y da seguimiento al avance del proyecto |
-| De apoyo | 4 | Gestiona los riesgos y cambios, mide los resultados y asegura la calidad | 
-| Clave / misional | 11 | Cubre el ciclo de vida de la aplicación, desde la identificación de las necesidades de los interesados hasta la operación y el mantenimiento |
+| De apoyo | 5 | Gestiona los riesgos y cambios, mide los resultados y asegura la calidad | 
+| Clave / misional | 12 | Cubre el ciclo de vida de la aplicación, desde la identificación de las necesidades de los interesados hasta la operación y el mantenimiento |
 
 
 
@@ -262,6 +262,84 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 - **Recursos:** Equipo del proyecto, entorno de desarrollo, repositorio Git y base de datos de pruebas
 
 
+
+
+#### **Proceso: Integración (6.4.8)**
+- **Tipo:** Clave o misional.
+- **Justificación:**  Una compra o reventa requiere que los módulos internos y los servicios externos intercambien datos y produzcan el resultado esperado.
+- **Entradas:** Componentes implementados, especificaciones de interfaz y entornos de prueba.
+- **Actividades (6.4.8.3)**
+  1. Conectar los módulos de reventa, reservas, pagos y transferencia según sus dependencias.
+  2. Comprobar que la respuesta de la pasarela se asocie con la reserva correcta y que el pago al vendedor se ordene después de transferir la entrada.
+  3. Probar las interfaces de correo, notificaciones y cámara, y repetir los recorridos afectados tras corregir fallos.
+- **Salidas:** Versión integrada y registro de pruebas e incidencias de integración.
+- **Recursos:** Entorno de integración, pasarela de pruebas, servicios de correo y notificaciones y teléfonos móviles.
+- **Trazabilidad:**  Paso 2: Requisitos de interfaz, [RF-24] y [RF-30].
+
+
+
+
+#### **Proceso: Verificación (6.4.9)**
+- **Tipo:**  Clave o misional.
+- **Justificación:**  Permite comprobar si los módulos y la aplicación integrada cumplen los requisitos especificados.
+- **Entradas:**  Versión para pruebas, requisitos, criterios de aceptación y datos de prueba.
+- **Actividades (6.4.9.3)**
+  1. Preparar los casos con su requisito, condiciones iniciales y resultado esperado
+  2. Probar reservas simultáneas, confirmaciones de pago tardías y escaneos repetidos
+  3. Comparar los resultados con los criterios de aceptación, guardar la evidencia y repetir las pruebas afectadas tras cada corrección
+- **Salidas:** Resultados por requisito, evidencias de verificación y defectos registrados.
+- **Recursos:** Casos de prueba, entorno de pruebas, pasarela de pruebas y dispositivos móviles.
+- **Trazabilidad:** En [RF-21], [RF-27] y [RNF-11].
+
+
+#### **Proceso: Transición (6.4.10)**
+- **Tipo:** Clave o misional.
+- **Justificación:** La versión aprobada debe quedar instalada y conectada a los servicios que necesita para prestar el servicio.
+- **Entradas:** Versión aprobada para despliegue, configuración del entorno y especificaciones de las interfaces.
+- **Actividades (6.4.10.3)**
+  1. Preparar el entorno, revisar las conexiones externas y preveer cómo recuperar la versión anterior
+  2. Desplegar la versión y comprobar que se puede consultar un evento, reservar y recibir el resultado del pago
+  3. Registrar la versión y las incidencias, y entregar las instrucciones de puesta en marcha del servicio
+- **Salidas:** Versión desplegada, registro de comprobaciones y guía básica de operación.
+- **Recursos:** Entorno de destino, herramientas de despliegue y lista de comprobación.
+
+
+#### **Proceso: Validación (6.4.11)**
+- **Tipo:**  Clave o misional.
+- **Justificación** Permite saber si los compradores, revendedores y personal de ingreso pueden completar sus tareas en buenas condiciones
+- **Entradas:** Versión evaluable, necesidades de los interesados y escenarios de uso de la plataforma
+- **Actividades (6.4.11.3)**
+  1. Definir participantes, tareas y condiciones representativas de compra, reventa e ingreso
+  2. Observar las tareas y contrastar el resultado con la meta del mapa: al menos el 90 % selecciona un asiento sin ayuda en menos de 30 segundos
+  3. Registrar las dificultades y volver a evaluar las tareas después de los ajustes
+- **Salidas:** Resultados de validación por escenario, problemas de uso y ajustes propuestos.
+- **Recursos:** Participantes representativos, teléfonos, guiones de prueba y eventos simulados.
+- **Trazabilidad:** Extensión 2 del modelo verbal y [RNF-13].
+
+
+#### **Proceso: Operación (6.4.12)**
+- **Tipo:**  Clave o misional.
+- **Justificación:**  TicketGo debe responder durante los picos de ventas y permitir que el personal valide las entradas al inicio de los eventos.
+- **Entradas:** Versión desplegada, calendario de eventos, objetivos de disponibilidad y guía de operación.
+- **Actividades (6.4.12.3)**
+  1. Supervisar la disponibilidad, los pagos y la validación de QR durante las ventas y el ingreso
+  2. Atender alertas y consultas. Para un pago pendiente, revisar el estado de la reserva y la respuesta de la pasarela
+  3. Registrar el impacto y la duración de los incidentes, y remitir a mantenimiento los que requieran cambios
+- **Salidas:** Registros de operación, datos de disponibilidad, consultas atendidas e incidentes reportados.
+- **Recursos:**  Personal responsable de la operación, registros de la aplicación y herramientas de monitoreo
+
+
+#### **Proceso:Mantenimiento (6.4.13)**
+- **Tipo:**  Clave o misional.
+- **Justificación:**  El enunciado prevé actualizaciones y correcciones regulares y los cambios en interfaces externas también pueden afectar las versiones en uso.
+- **Entradas:**  Incidentes de operación, defectos, solicitudes de cambio y avisos de proveedores.
+- **Actividades (6.4.13.3)**
+  1. Reproducir los incidentes, identificar los componentes afectados y priorizar las correcciones
+  2. Corregir el defecto y repetir el caso original. En reventa, comprobar que se rechaza el QR anterior y se acepta el vigente
+  3. Ejecutar pruebas de regresión, documentar la versión corregida y comprobar su resultado en operación
+- **Salidas:** Correcciones verificadas, versiones de mantenimiento y registro de cambios
+- **Recursos:**  Equipo del proyecto, repositorio, registro de incidencias y entorno de pruebas
+- **Trazabilidad:**  Enunciado y [RNF-09] Mantenimiento de la plataforma.
 
 
 
