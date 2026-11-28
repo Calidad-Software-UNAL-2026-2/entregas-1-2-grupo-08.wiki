@@ -16,7 +16,17 @@ En resumen:
 
 ## 2. Selección y tailoring de procesos
 
-De los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, seleccione los pertinentes al alcance del proyecto, clasificándolos en las tres categorías anteriores, y justifique brevemente por qué se incluye cada uno (*tailoring*). No es necesario citar textualmente ninguna cláusula en este paso — eso solo aplica al Paso 7.
+Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se seleccionaron los siguientes para el alcance del proyecto, así:
+
+| Tipo de proceso | Cantidad | ¿Por qué se seleccionan para nuestro proyecto TicketGo? |
+|---|---|---|
+| Estratégico | 2 | Planifica el trabajo y da seguimiento al avance del proyecto |
+| De apoyo | 4 | Gestiona los riesgos y cambios, mide los resultados y asegura la calidad | 
+| Clave / misional | 11 | Cubre el ciclo de vida de la aplicación, desde la identificación de las necesidades de los interesados hasta la operación y el mantenimiento |
+
+
+
+
 
 ## 3. Molde de caracterización (copiar y pegar por cada proceso)
 
