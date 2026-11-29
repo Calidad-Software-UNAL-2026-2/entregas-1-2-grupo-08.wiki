@@ -5,7 +5,7 @@
 | Objetivo | Descripción |
 | -------- | ----------- |
 |      Desempeño    |   Entregar TicketGo con los 35 requisitos funcionales y los 17 no funcionales de la línea base del Paso 2, organizados en los módulos MOD-00 a MOD-09. |
-|   Tiempo   |       Complementar el desarrollo y la entrega dentro del plazo de 6 meses fijado por el cliente en la licitación.    |
+|   Tiempo   |       Completar el desarrollo y la entrega dentro del plazo de 6 meses fijado por el cliente en la licitación.    |
 |    Costo  |    Ejecutar el proyecto dentro del presupuesto que se estime en el Paso 6, con reservas de contingencia y de gestión.        |
 |   Calidad   |    Cumplir los objetivos de calidad definidos en los RNF (desempeño, seguridad, disponibilidad, usabilidad, etc.).         |
 |  Satisfacción del cliente    | Lograr que el cliente acepte TicketGo al cierre del proyecto, con las funcionalidades pedidas en el enunciado y sus extensiones.            |
@@ -15,14 +15,14 @@
 
 | Tipo | Restricción |
 | ---- | ----------- |
-|   Tiempo   |     Plazo máximo de 6 meses desde el inicio hasta la entrega al cliente.      |
-|    Recursos  |      El proyecto lo ejecuta un equipo de  4 integrantes, usando GitHub (wiki, Issues, Project y Actions)  como sistema habilitante; no hay personal ni presupuesto adicional más allá de lo que se estime en el paso 6.
-|  Alcance    |    Solo se construye lo que está en la línea base de requisitos del paso 2; todo cambio posterior queda registrado en el historial de la wiki y se justifica.        |
+|   Tiempo   |     Plazo máximo de 6 meses desde el inicio hasta el cierre del proyecto, incluido el período de soporte inicial.    |
+|    Recursos  |      El proyecto lo ejecuta un equipo de  4 integrantes, usando GitHub (wiki, Issues, Project y Actions)  como sistema habilitante; no hay personal ni presupuesto adicional más allá de lo que se estime en el Paso 6.
+|  Alcance    |    Solo se construye lo que está en la línea base de requisitos del Paso 2; todo cambio posterior queda registrado en el historial de la wiki y se justifica.        |
 |   Tecnológica   |      Los pagos se procesan en una pasarela externa y los avisos, por un servicio de notificaciones.       |
 |     De negocio |  Cada organizador define el límite de entradas por cuenta, y la reserva lo aplica; la verificación en dos pasos (2FA) es opcional.|
 
 ## 3. Qué entra en el alcance
-El proyecto comprende el diseño, la construcción, la verificación y la entrega de la aplicación TicketGo, con los siguientes módulos de la línea base de requisitos (Paso 2), además de la documentación de gestión del proyecto (PMP y contrato) y un período de soporte inicial tras la entrega:
+El proyecto comprende el diseño, la construcción, la verificación y la entrega de la aplicación TicketGo, con los siguientes módulos de la línea base de requisitos (Paso 2), además de la documentación de gestión del proyecto (PMP y contrato) y un período de soporte inicial tras la entrega, dentro del plazo de 6 meses:
  
 - **MOD-00 Transversal:** Requisitos no funcionales que aplican a todo el sistema: tiempos de carga y respuesta, escalabilidad, disponibilidad en horas pico, cifrado de comunicaciones, accesibilidad, usabilidad (SUS), satisfacción del cliente y mantenimiento de la plataforma.
 - **MOD-01 Gestión de cuentas de usuarios y autenticación:** Registro, inicio de sesión, verificación de dos factores y recuperación de contraseña.
