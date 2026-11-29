@@ -358,6 +358,4 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 ## 4. Diagrama del mapa de procesos
 
-Elabore un diagrama (herramienta libre) que muestre los tres tipos de procesos y su relación entre sí, y arrástrelo directamente a este editor — GitHub lo sube y genera el enlace automáticamente.
-
-<!-- Arrastra aquí la imagen del mapa de procesos -->
+<img width="1484" height="1448" alt="TicketGo-Mapa-de-procesos drawio" src="https://github.com/user-attachments/assets/944db71d-6ece-4468-9227-c4c245ba3c93" />
