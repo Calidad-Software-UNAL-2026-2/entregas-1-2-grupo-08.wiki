@@ -36,7 +36,9 @@ El workflow de flujo único del Paso 3 muestra el orden de una pasada completa p
 3. **Los requisitos ya están definidos.** La línea base del Paso 2 (35 RF y 17 RNF) está aprobada, por lo que no se necesita un modelo que redescubra requisitos en cada vuelta. Basta con construir por partes lo ya especificado.
 4. **Dependencias claras entre módulos.** Los módulos se apoyan unos en otros (cuentas, eventos, reserva, compra, reventa), lo que da un orden natural de construcción.
 5. **Equipo de 4 integrantes.** Un equipo pequeño trabaja mejor concentrado en un incremento a la vez que repartido en ramas paralelas.
-6. **Por qué no otros modelos.**
-- Cascada: concentraría integración y pruebas al final, con alto riesgo de descubrir los problemas de pagos o de QR demasiado tarde.
-- Iterativo puro o ágil: se adapta a requisitos que cambian, pero aquí el alcance está contratado y cerrado.
-- Espiral: añadiría un análisis de riesgos formal por ciclo que excede lo que necesita un proyecto de este tamaño y plazo 
+
+ **Por qué no otros modelos.**
+
+- *Cascada:* concentraría integración y pruebas al final, con alto riesgo de descubrir los problemas de pagos o de QR demasiado tarde.
+- *Iterativo puro o ágil:* se adapta a requisitos que cambian, pero aquí el alcance está contratado y cerrado.
+- *Espiral:* añadiría un análisis de riesgos formal por ciclo que excede lo que necesita un proyecto de este tamaño y plazo.
