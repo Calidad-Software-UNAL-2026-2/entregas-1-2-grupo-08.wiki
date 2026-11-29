@@ -52,7 +52,7 @@ _Herramienta libre (diagrams.net, PowerPoint, Excel, a mano, etc.).
 Arrastra la imagen/captura directamente a este editor — GitHub la sube
 y genera el enlace automáticamente._
 
-<!-- Arrastra aquí la imagen del EDT -->
+<img width="1401" height="1146" alt="EDT" src="https://github.com/user-attachments/assets/7677db90-6750-4fdc-9ea7-941ac24b80e5" />
 
 ## 6. Índice de entregables del proyecto
 
