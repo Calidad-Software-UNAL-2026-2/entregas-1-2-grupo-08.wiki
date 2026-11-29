@@ -4,17 +4,25 @@
 
 | Objetivo | Descripción |
 | -------- | ----------- |
-|          |             |
+|      Desempeño    |   Entregar TicketGo con los 35 requisistos funcionales y los 17 no funcionales de la línea base del paso 2, Organizados en los módulos MOD-00 a MOD-09. |
+|   Tiempo   |       Complementar el deasrrollo y la entrega dentro del plazo de 6 meses fijado por el cliente en la licitación.    |
+|    Costo  |    Ejecutar el proyecto dentro del presupuesto que se estime en el paso 6, con reservas de contingencia y de gestión.        |
+|   Calidad   |    Cumplir los objetivos de calidad definidos en los RNF (desempeño, seguridad, disponibilidad, usabilidad, etc.).         |
+|  Satisfacción del cliente    | Lograr que el cliente acepte TicketGo al cierre del proyecto, con las funcionalidades pedidas en el enunciado y sus extenciones.            |
+
 
 ## 2. Restricciones del proyecto
 
 | Tipo | Restricción |
 | ---- | ----------- |
-|      |             |
+|   Tiempo   |     Plazo máximo de 6 meses desde el inicio hasta la entrega al cliente        |
+|    Recursos  |      El proyecto lo ejecuta un equipo de  4 integrantes, usando GitHub (wiki, Issues, Project y Actions)  como sistema habilitante; no hay personal ni presupuesto adicional mas allá de lo que se estime en el paso 6.
+|  Alcance    |    Solo se construye lo que está en la línea base de requisitos del paso 2; todo cambio posterior queda registrado en el historial de la wiki y se justifica         |
+|   Tecnológia   |      Los pagos se procesan en una pasarela externa y los avisos, por un servicio de notificaciones.       |
+|     De negocio |  Cada organizador define el límite de entradas por cuenta, y la reserva lo aplica; la verificación en dos pasos (2FA) es opcional.|
 
 ## 3. Qué entra en el alcance
-
--
+ 
 
 ## 4. Qué NO entra en el alcance
 
