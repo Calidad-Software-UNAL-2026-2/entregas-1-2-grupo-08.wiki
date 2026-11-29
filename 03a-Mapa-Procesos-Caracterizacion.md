@@ -354,7 +354,6 @@ Según los procesos del ciclo de vida de la **ISO/IEC/IEEE 12207:2017**, se sele
 
 
 
-> Recuerde: estos procesos, además de caracterizarse aquí, deben quedar representados en `docs/mapa-procesos.md` mediante el workflow de GitHub Actions correspondiente (flujo único o paralelo, según el modelo de ciclo de vida) — ver el `README.md` del repositorio.
 
 
 ## 4. Diagrama del mapa de procesos
