@@ -16,17 +16,17 @@
 | Tipo | Restricción |
 | ---- | ----------- |
 |   Tiempo   |     Plazo máximo de 6 meses desde el inicio hasta el cierre del proyecto, incluido el período de soporte inicial.    |
-|    Recursos  |      El proyecto lo ejecuta un equipo de  4 integrantes, usando GitHub (wiki, Issues, Project y Actions)  como sistema habilitante; no hay personal ni presupuesto adicional más allá de lo que se estime en el Paso 6.
+|    Recursos  |      El proyecto lo ejecuta un equipo de  4 integrantes, usando GitHub (wiki, Issues, Project y Actions)  como sistema habilitante; no hay personal ni presupuesto adicional más allá de lo que se estime en el Paso 6.|
 |  Alcance    |    Solo se construye lo que está en la línea base de requisitos del Paso 2; todo cambio posterior queda registrado en el historial de la wiki y se justifica.        |
 |   Tecnológica   |      Los pagos se procesan en una pasarela externa y los avisos, por un servicio de notificaciones.       |
-|     De negocio |  Cada organizador define el límite de entradas por cuenta, y la reserva lo aplica; la verificación en dos pasos (2FA) es opcional.|
+|     De negocio |  Cada organizador define el cupo del evento y, opcionalmente, el máximo de entradas por cuenta; la verificación en dos pasos (2FA) es opcional.|
 
 ## 3. Qué entra en el alcance
 El proyecto comprende el diseño, la construcción, la verificación y la entrega de la aplicación TicketGo, con los siguientes módulos de la línea base de requisitos (Paso 2), además de la documentación de gestión del proyecto (PMP y contrato) y un período de soporte inicial tras la entrega, dentro del plazo de 6 meses:
  
 - **MOD-00 Transversal:** Requisitos no funcionales que aplican a todo el sistema: tiempos de carga y respuesta, escalabilidad, disponibilidad en horas pico, cifrado de comunicaciones, accesibilidad, usabilidad (SUS), satisfacción del cliente y mantenimiento de la plataforma.
 - **MOD-01 Gestión de cuentas de usuarios y autenticación:** Registro, inicio de sesión, verificación de dos factores y recuperación de contraseña.
-- **MOD-02 Gestión de eventos:** Publicación y edición de eventos, configuración del cupo, definición del mapa de asientos y consulta de las ventas propias del organizador.
+- **MOD-02 Gestión de eventos:** Publicación y edición de eventos, configuración del cupo y, opcionalmente, del máximo de entradas por cuenta, definición del mapa de asientos y consulta de las ventas propias del organizador.
 - **MOD-03 Administración de la plataforma:** Panel de administración, supervisión de eventos publicados, verificación de ventas, atención de consultas y asignación de roles y permisos.
 - **MOD-04 Búsqueda y consulta de eventos:** Búsqueda por categoría y ubicación, y consulta del detalle de un evento.
 - **MOD-05 Reserva de entradas:** Mapa de asientos o cantidad de entradas, selección de asientos, reserva por 10 minutos y liberación al vencer, sin doble venta.
@@ -39,7 +39,7 @@ El proyecto comprende el diseño, la construcción, la verificación y la entreg
 
 - Comparación de precios entre plataformas: Se evaluó como extensión y se descartó, sin requisitos que la respalden.
 - Cobro de comisión por parte de la plataforma.
-- Operación y mantenimiento evolutivo de TicketGo después del periodo de soporte inicial.
+- Operación y mantenimiento evolutivo de TicketGo después del período de soporte inicial.
 - Reembolsos y cancelaciones de entradas: no hay requisitos que los cubran en la línea base.
 
 > Los criterios de aceptación y las exclusiones no se redactan como
