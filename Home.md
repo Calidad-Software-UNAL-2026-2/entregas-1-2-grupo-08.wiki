@@ -12,7 +12,7 @@ Registren aquí el reparto antes de empezar.
 
 | Integrante (usuario de GitHub) | Ejercicio de *tailoring* que lidera |
 |---|---|
-| | Paso 5 — gestión de riesgos |
+| @darestrepob-hash | Paso 5 — gestión de riesgos |
 | | Paso 6 — estimación, cronograma y presupuesto |
 | | Paso 7 — proceso 1: |
 | | Paso 7 — proceso 2: |
@@ -29,7 +29,7 @@ Registren aquí el reparto antes de empezar.
 | 3 | Mapa de procesos (clave) | `docs/mapa-procesos.md` (generado por Actions) | ⬜ |
 | 4 | Declaración de alcance, EDT y entregables | [[04b-Declaracion-Alcance]] | ⬜ |
 | 4 | Modelo de ciclo de vida | [[04c-Modelo-Ciclo-Vida]] | ⬜ |
-| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ⬜ |
+| 5 | Introducción y tailoring de gestión de riesgos | [[05a-Intro-Gestion-Riesgos]] | ✅ |
 | 5 | Registro de riesgos | Pestaña Issues + vista "Registro de Riesgos" del Project | ⬜ |
 | 6 | Introducción, tailoring y estimación (FPA + Planning Poker) | [[06a-Intro-Estimacion]] | ⬜ |
 | 6 | Cronograma (hitos, PERT, ruta crítica) | Milestones + Issues + vista "Roadmap" del Project | ⬜ |
