@@ -65,7 +65,7 @@ Propósito: «establecer y mantener el plan que será empleado para ejecutar y m
 | SP 1.1 | «Estimar el alcance del proyecto» | Ya realizada en el Paso 4 (04b). |
 | SP 1.2 | «Estimar atributos de las tareas y de los productos del proyecto» | Se aplica: tamaño funcional con FPA sobre los requisitos del Paso 2. |
 | SP 1.3 | «Definir el ciclo de vida del proyecto» | Ya realizada en el Paso 4 (04c). |
-| SP 1.4 | «Estimar esfuerzo y costo del proyecto» | Se aplica: Planning Poker y conversión del esfuerzo en costo. |
+| SP 1.4 | «Estimar esfuerzo y costo del proyecto» | Se aplica: FPA y Planning Poker, y conversión del esfuerzo en costo. |
 | SG 2 | «Desarrollar el plan de proyecto: Se establece y mantiene un plan de proyecto que es empleado para administrar el proyecto.» | Se aplica parcialmente |
 | SP 2.1 | «Establecer el cronograma y el presupuesto del proyecto» | Se aplica: hitos, actividades, PERT, ruta crítica, Gantt, reservas y curva S. |
 | SP 2.2 | «Identificar los riesgos del proyecto» | Se aplica parcialmente: se toma el Registro de Riesgos del Paso 5 para dimensionar la reserva de contingencia. |
@@ -82,18 +82,18 @@ Propósito: «establecer y mantener el plan que será empleado para ejecutar y m
 
 ## Estimación de esfuerzos (FPA + Planning Poker)
 
-_Desarrollar en una hoja de cálculo externa (Excel/Sheets) y adjuntarla
-arrastrándola a este editor. Debajo, agregar la tabla-resumen con los
-resultados finales de ambas técnicas._
-
 ### Resumen de resultados
 
 | Técnica | Resultado | Observaciones |
 |---|---|---|
-| FPA | | |
-| Planning Poker | | |
+| FPA | 302,5 PF ajustados (275 UFP × VAF 1,10) → 3.630 h técnicas + 363 h de gestión = 3.993 h (≈ 499 días-persona) | 35 transacciones (un RF = una transacción) y 12 funciones de datos (10 ILF y 2 EIF). Productividad de 12 h/PF (rango 10–15 visto en clase). Usa el 91 % de la capacidad del equipo: 4.368 h (4 personas, 42 h por semana, 26 semanas). |
+| Planning Poker |  373 puntos ≈ 298 días-persona | Votaron los 4 integrantes sobre los 35 RF, en 1 a 3 rondas, con escala Fibonacci. Calibración inicial: 5 puntos ≈ 4 días-persona (0,8 días-persona por punto), porque aún no hay velocidad histórica. Los RNF no se votan: se reflejan en las 14 características del FPA y en el paquete 1.2.4 de la EDT.  |
 
-<!-- Arrastra aquí el archivo de Excel con el detalle completo -->
+La diferencia entre las dos técnicas es de un 40 %: el FPA parte del tamaño funcional y de un factor de productividad, y el Planning Poker del juicio del equipo y de una calibración acordada por el equipo. El cronograma se planea con el rango y se recalibrará con la velocidad real al terminar los primeros incrementos.
+
+El detalle completo, con los votos por ronda y los cálculos, está en la hoja de cálculo adjunta:
+
+[TicketGo-Estimacion-FPA-PlanningPoker.xlsx](https://github.com/user-attachments/files/35645689/TicketGo-Estimacion-FPA-PlanningPoker.xlsx)
 
 ---
 
