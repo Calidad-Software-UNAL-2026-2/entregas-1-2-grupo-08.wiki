@@ -42,3 +42,7 @@ El workflow de flujo único del Paso 3 muestra el orden de una pasada completa p
 - *Cascada:* concentraría integración y pruebas al final, con alto riesgo de descubrir los problemas de pagos o de QR demasiado tarde.
 - *Iterativo puro o ágil:* se adapta a requisitos que cambian, pero aquí el alcance está contratado y cerrado.
 - *Espiral:* añadiría un análisis de riesgos formal por ciclo que excede lo que necesita un proyecto de este tamaño y plazo.
+
+## Diagrama del modelo 
+
+<img width="1402" height="634" alt="TicketGo-Ciclo-de-vida drawio" src="https://github.com/user-attachments/assets/ab7ff9b1-1217-4ad1-80e8-fb430d53bafd" />
