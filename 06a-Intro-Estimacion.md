@@ -14,7 +14,11 @@ prácticas específicas y genéricas del CMMI asociados a dichos procesos.
 
 ## Desarrollo del tailoring
 
-_(redactar aquí)_
+### 1. Cómo abordará el equipo la estimación, el cronograma y el presupuesto
+
+El equipo planifica TicketGo a partir de lo ya definido en el Paso 4: la declaración de alcance, la EDT y el modelo de ciclo de vida incremental. Del proceso de Planificación del Proyecto (6.3.1) de la ISO/IEC/IEEE 12207:2017 se aplica la actividad de planificar la gestión del proyecto (cronograma, costos, responsables), porque la actividad de definir el proyecto ya se ejecutó en el Paso 4 y la de activar el proyecto no entra en el alcance de la entrega. Del CMMI se aplican las prácticas genéricas de GG 2 y el área de proceso Planificación del Proyecto (PP), con énfasis en estimar atributos y esfuerzo (SP 1.2 y SP 1.4) y en establecer el cronograma y el presupuesto (SP 2.1).
+
+
 
 ---
 
