@@ -3,6 +3,7 @@
 ## 1. Identificación de procesos involucrados
 
 Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03a-Mapa-Procesos-Caracterizacion]]) están involucrados en la gestión de calidad, riesgos y ruta crítica. Complete las tres tablas siguientes.
+1. **Verificación (6.4.9):** [[07c‐Proceso‐Verificación]]
 
 ### 1.1 Procesos vs. requisitos de calidad (no funcionales)
 
