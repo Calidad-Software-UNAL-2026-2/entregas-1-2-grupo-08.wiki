@@ -8,7 +8,9 @@ Identifique qué procesos del ciclo de vida del proyecto (caracterizados en [[03
 
 | Proceso del ciclo de vida | ¿Está involucrado en la gestión de requisitos de calidad? (Cuál/Cuáles Requisitos) | Cómo se involucra |
 |---|---|---|
-| | | |
+| Verificación (6.4.9) | [RNF-11] Cero doble venta y [RNF-16] Cero entradas duplicadas aceptadas en el ingreso |Comprueba que dos compras simultáneas no asignen el mismo asiento y que el sistema rechace los QR ya usados o invalidados por una reventa. |
+| | |
+| | |
 
 ### 1.2 Procesos vs. riesgos
 
