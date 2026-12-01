@@ -14,7 +14,7 @@ Registren aquí el reparto antes de empezar.
 |---|---|
 | @darestrepob-hash | Paso 5 — gestión de riesgos |
 | @Davidr030 | Paso 6 — estimación, cronograma y presupuesto |
-| @Distorssion | Paso 7 — proceso 1: Verificación (6.4.9) |
+| [Juan Pablo Muñoz Jiménez](https://github.com/Distorssion) | Paso 7 — proceso 1: Verificación (6.4.9) |
 | | Paso 7 — proceso 2: |
 | | Paso 7 — proceso 3: |
 
