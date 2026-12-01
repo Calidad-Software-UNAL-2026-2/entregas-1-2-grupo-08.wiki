@@ -14,6 +14,9 @@
 
 El costo laboral sale de las horas probables de las 24 actividades del cronograma. La tarifa de $40.000 por hora es un supuesto del equipo. La infraestructura incluye hosting, correo y notificaciones, monitoreo y copias de seguridad, y dominio con certificado.
 
+[TicketGo-Presupuesto-CurvaS.xlsx](https://github.com/user-attachments/files/35707160/TicketGo-Presupuesto-CurvaS.xlsx)
+
+
 ## Reservas
 
 | Concepto | Valor | Justificación |
