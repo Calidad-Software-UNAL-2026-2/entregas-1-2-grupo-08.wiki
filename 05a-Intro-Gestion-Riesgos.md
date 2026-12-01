@@ -78,6 +78,7 @@ Para garantizar criterios homogéneos entre todo el equipo, se utilizan escalas 
 
 * **Escala de Probabilidad:** `1` Muy baja (< 10 %) | `2` Baja (10–30 %) | `3` Media (31–50 %) | `4` Alta (51–75 %) | `5` Muy alta (> 75 %).
 * **Escala de Impacto:** `1` Insignificante | `2` Menor (retraso leve sin afectar hito) | `3` Moderado (requiere ajuste interno en el incremento) | `4` Mayor (compromete la entrega o calidad de un incremento) | `5` Catastrófico (bloquea la operación crítica, pagos o seguridad del sistema).
+* **Equivalencia con el formulario de GitHub Issues:** Para diligenciar los campos desplegables de la plantilla `Riesgo`, las puntuaciones `1–2` corresponden a **Bajo/Baja**, `3` a **Medio/Media** y `4–5` a **Alto/Alta**.
 * **Nivel de Exposición (Probabilidad × Impacto) y Umbrales:**
   * **Bajo (1 – 4):** Riesgo aceptable; se monitorea de forma pasiva sin requerir planes complejos.
   * **Medio (5 – 9):** Requiere plan de mitigación preventivo y seguimiento quincenal.
