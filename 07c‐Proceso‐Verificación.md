@@ -17,11 +17,13 @@
 
 ## 3. Caracterización según CMMI
 
-> **Es obligatorio citar textualmente cada cláusula seleccionada.**
+Se selecciona el área de proceso **Verificación** para comprobar que los módulos de TicketGo cumplen los requisitos especificados. En el incremento 2 se verificará la prevención de la doble venta y el rechazo de escaneos repetidos. En el incremento 3 se verificará que, después de una reventa confirmada, el QR anterior quede invalidado y sea rechazado en el ingrso.
 
 | Área de proceso / objetivo / práctica | Decisión | Justificación |
 |---|---|---|
-| | "..." | |
+| **SG 1** - "Preparar la Verificación" | Se aplica | Antes de ejecutar las pruebas se definirán los artefactos, el entorno (ambiente) y los criterios con los que se determinan el cumplimiento |
+| **SP 1.1** - "Seleccionar Artefactos para su Verificación" | Se aplica | Se seleccionarán las versiones integradas de reserva, compra y control de acceso en el incremento 2, y las de reventa y control de acceso en el incremento 3. La selección se basa en [RNF-11], [RNF-16],[RSG-01] y[RSG-04] |
+| | | |
 
 ## 4. Narrativa de implementación consolidada
 
