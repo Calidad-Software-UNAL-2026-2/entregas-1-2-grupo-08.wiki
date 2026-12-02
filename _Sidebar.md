@@ -21,7 +21,8 @@
   - [[07a-Aplicacion-Normativa]]
   - [[07b-Molde-Caracterizacion-Proceso]]
   - [[07c‐Proceso‐Verificación]]
-  - _(agregar aquí cada proceso caracterizado: 07c-Proceso-Nombre, 07d-Proceso-Nombre, ... mínimo tres)_
+  - [[07d-Proceso-Integración]]
+  - [[07e-Proceso-Validación]]
 - Paso 8:
   - [[08a-PMP]]
   - [[08b-Contrato]]
