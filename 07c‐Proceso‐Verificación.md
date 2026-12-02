@@ -15,6 +15,9 @@
 | **6.4.9.3, b, 2** de "Perform the verification procedures." | Se aplica | En el incremento 3 se ejecutará el caso en el entorno de pruebas y se comparará el resultado observado con el esperado |
 | **6.4.9.3, c, 4** de "Maintain traceability of the verified software system elements" | Se aplica | El registro de prueba vinculará la versión verificada, el caso, [RF-30], [RNF-16] y la evidencia del resultaddo |
 
+
+Se tomó como referencia el PDF *ISO12207 Softwarelifecycle processes.pdf*, que contiene la norma ISO/IEC/IEEE 12207:2017, *Systems and software engineering Software life cycle processes*. Las citas de la tabla se tomaron de la cláusula 6.4.9.3, "Activities and tasks", pag 83–84.
+
 ## 3. Caracterización según CMMI
 
 
@@ -28,9 +31,10 @@ Se selecciona el área de proceso **Verificación** para comprobar que los módu
 | **SP 1.1** - "Seleccionar Artefactos para su Verificación" | Se aplica | Se seleccionarán las versiones integradas de reserva, compra y control de acceso en el incremento 2, y las de reventa y control de acceso en el incremento 3. La selección se basa en [RNF-11], [RNF-16],[RSG-01] y[RSG-04] |
 | **SP 1.2** - "Establecer el Ambiente de Verificación" | Se aplica | Se preparará un entorno de pruebas con cuentas, eventos, asientos y entradas de prueba. Para el caso de reventa se usará una confirmación de pago de prueba y un dispositivo con el que se pueda escanear el QR anterior para verificar|
 | **SP 1.3** - "Establecer Procedimientos y Criterios de Verificación" |Se aplica|Cada caso indicará el requisito asociado, las condiciones iniciales, los pasos y el resultado esperado. Para [RF-30], después de confirmar la reventa se escaneará el QR anterior. El caso cumple si TicketGo rechaza el ingreso, de acuerdo con [RNF-16] |
-|**SG 3** - Verificar Artefactos Seleccionados| Se aplica |Se comprobarán los requisitos sobre la versión integrada de cada incremento y se conservará evidencia del resultado |
-|**SP 3.1** - Realizar la Verificación| Se applica| Se ejecutarán los casos previstos, se comparará el resultado observado con el esperado y se registrarán la versión probada, el requisito, el resultado y la evidencia. En el incremento 2 se comprobará que el mismo asiento no se venda dos veces y que un QR usado sea rechazado. En el incremento 3 se comprobará el rechazo del QR invalidado por la reventa.|
-|**SP 3.2** - Analizar los resultados de la Verificación e Identificar Acciones Correctivas | Se aplica|Si un resultado difiere del esperado, se registrará el defecto con los pasos para reproducirlo, la evidencia y el requisito afectado. Tras la corrección se repetirá el caso y se conservará el nuevo resultado |
+|**SG 2**|||
+|**SG 3** - "Verificar Artefactos Seleccionados" | Se aplica |Se comprobarán los requisitos sobre la versión integrada de cada incremento y se conservará evidencia del resultado |
+|**SP 3.1** - "Realizar la Verificación" | Se applica| Se ejecutarán los casos previstos, se comparará el resultado observado con el esperado y se registrarán la versión probada, el requisito, el resultado y la evidencia. En el incremento 2 se comprobará que el mismo asiento no se venda dos veces y que un QR usado sea rechazado. En el incremento 3 se comprobará el rechazo del QR invalidado por la reventa.|
+|**SP 3.2** - "Analizar los resultados de la Verificación e Identificar Acciones Correctivas" | Se aplica|Si un resultado difiere del esperado, se registrará el defecto con los pasos para reproducirlo, la evidencia y el requisito afectado. Tras la corrección se repetirá el caso y se conservará el nuevo resultado |
 
 ### 3.1 Objetivo y prácticas genéricas
 
@@ -43,6 +47,8 @@ Se selecciona el área de proceso **Verificación** para comprobar que los módu
 | **GP 2.6** - "Administrar la configuración" | Se aplica | Los procedimientos se mantendrán versionados y cada ejecución quedará vinculada con la versión evaluada y su evidencia. Así se podrá distinguir el resultado original del obtenido tras una corrección. |
 | **GP 2.8** - "Monitorear y controlar los procesos" | Se aplica | Antes del cierre del incremento se revisarán los casos pendientes, los fallidos y los que deban repetirse. Si un fallo afecta un requisito prioritario, se acordará la acción correctiva y se hará seguimiento a su nueva verificación |
 
+
+Se tomó como referencia el PDF *Practicas CMMI.pdf Una Introducción a CMMI* de Axentia, las prácticas específicas se tomaron del área "Verificación (VE)", pag 26–27. El objetivo y las prácticas genéricas se tomaron de la sección "Objetivos y Prácticas Genéricas" pag 12. La columna de justificacion es como se aplicarán en TicketGo.
 
 ## 4. Narrativa de implementación consolidada
 
