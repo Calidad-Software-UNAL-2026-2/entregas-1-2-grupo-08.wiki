@@ -46,7 +46,7 @@ La curva sube de forma casi constante porque los cuatro integrantes trabajan des
 
 - El cronograma tiene **24 actividades** (issues `[ACT-XX]`) agrupadas en **5 hitos** (Milestones H1 a H5), que corresponden a los 5 paquetes de la EDT.
 - Se calculó la duración de cada actividad con **PERT** (optimista, probable y pesimista). El proyecto empieza el 1 de febrero de 2027 y termina el **19 de julio de 2027** (113 días hábiles, semana 25), con 9 días de holgura frente al plazo de 6 meses.
-- La **ruta crítica** tiene 13 actividades, marcadas con la etiqueta `ruta-critica`. Cualquier atraso en ellas mueve la fecha final.
+- La **ruta crítica** tiene 16 actividades, marcadas con la etiqueta `ruta-critica`. Cualquier atraso en ellas mueve la fecha final.
 - El Gantt está en el Project, en la vista Roadmap, con las fechas de inicio y fin de cada actividad.
 - El presupuesto total es de **$182.280.000 COP**: $155,68 millones de costo base, $17,92 millones de contingencia (calculada con los 10 riesgos del registro) y $8,68 millones de reserva de gestión.
 - Riesgo principal: en el escenario pesimista el proyecto duraría unos 135 días hábiles y no cumpliría el plazo. Por eso se vigila el avance en cada incremento y, si hace falta, se renegocia el alcance del incremento 3.
