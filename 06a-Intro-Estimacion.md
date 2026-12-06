@@ -88,12 +88,18 @@ Propósito: «establecer y mantener el plan que será empleado para ejecutar y m
 |---|---|---|
 | FPA | 302,5 PF ajustados (275 UFP × VAF 1,10) → 3.630 h técnicas + 363 h de gestión = 3.993 h (≈ 499 días-persona) | 35 transacciones (un RF = una transacción) y 12 funciones de datos (10 ILF y 2 EIF). Productividad de 12 h/PF (rango 10–15 visto en clase). Usa el 91 % de la capacidad del equipo: 4.368 h (4 personas, 42 h por semana, 26 semanas). |
 | Planning Poker |  373 puntos ≈ 298 días-persona | Votaron los 4 integrantes sobre los 35 RF, en 1 a 3 rondas, con escala Fibonacci. Calibración inicial: 5 puntos ≈ 4 días-persona (0,8 días-persona por punto), porque aún no hay velocidad histórica. Los RNF no se votan: se reflejan en las 14 características del FPA y en el paquete 1.2.4 de la EDT.  |
+| Cronograma | Termina el 19 de julio de 2027 (113 días hábiles, semana 25) | 24 actividades en 5 hitos; 16 están en la ruta crítica. Sobran 9 días frente al plazo de 6 meses. Está en el Roadmap del Project. |
 
 La diferencia entre las dos técnicas es de un 40 %: el FPA parte del tamaño funcional y de un factor de productividad, y el Planning Poker del juicio del equipo y de una calibración acordada por el equipo. El cronograma se planea con el rango y se recalibrará con la velocidad real al terminar los primeros incrementos.
+
+Si el esfuerzo real fuera como lo indica el FPA, el proyecto tardaría unos 135 días hábiles y no cumpliría el plazo, así que habrá que vigilarlo en cada incremento.
 
 El detalle completo, con los votos por ronda y los cálculos, está en la hoja de cálculo adjunta:
 
 [TicketGo-Estimacion-FPA-PlanningPoker.xlsx](https://github.com/user-attachments/files/35645689/TicketGo-Estimacion-FPA-PlanningPoker.xlsx)
+
+[TicketGo-Cronograma-PERT.xlsx](https://github.com/user-attachments/files/35944540/TicketGo-Cronograma-PERT.xlsx)
+
 
 ---
 
