@@ -1,4 +1,4 @@
-# Entrega 2 · Paso 3a — Proceso: Verificación
+# Entrega 2 - Paso 3a - KPI Proceso: Verificación
 
 ## 1. Identificación del proceso
 
