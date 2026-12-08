@@ -35,7 +35,7 @@
 - Paso 3:
   - [[E2-03a-Molde-KPI-Proceso]]
   - [[E2‐03b‐KPI‐Verificacion]]
-  - [[E2-03c-KPI-Integracion]]
+  - [[E2‐03c‐KPI‐Integracion]]
   - _(agregar aquí cada proceso: E2-03b-KPI-Nombre, E2-03c-KPI-Nombre, ...)_
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
