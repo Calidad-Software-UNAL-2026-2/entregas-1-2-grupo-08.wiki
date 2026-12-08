@@ -29,4 +29,6 @@ Un entorno de pruebas indisponible o una interfaz sin comprobar puede retrasar l
 | KPI-3. Entregas integradas oportunas y trazables | P3 | 100 * entregas a Verificación realizadas a tiempo y con registro completo / entregas previstas para el corte. Una entrega cuenta si, a más tardar en la fecha acordada en el plan de Integración, consta la entrega y su registro identifica la versión integrada, las versiones de sus componentes, los RF cubiertos y el resultado de los recorridos aplicables. Comparar el plan con el registro de entrega al corte. | Porcentaje: de 0 a 100% | 100% | < 100% | Una entrega tardía reduce el tiempo disponible para verificar. Un registro incompleto obliga a identificar de nuevo la versión o a repetir comprobaciones |
 
 
+**Nota:** Se registra "No aplica" cuando para la fecha de revisión / corte del KPI, hay 0 recorridos o entregas previstas (en este caso el denominador es cero y porcentaje queda indefinido)
+
 
