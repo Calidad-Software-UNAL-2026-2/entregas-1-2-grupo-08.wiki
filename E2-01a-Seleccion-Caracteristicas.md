@@ -11,11 +11,11 @@ Seleccione **como mínimo tres (3)** de las ocho características, teniendo en c
 | Característica | ¿Se incluye? (Sí / No) | Justificación | Issue `[CAR-XX]` |
 |---|---|---|---|
 | Adecuación funcional | No | Los RF se verifican con la aceptación de cada incremento y ningún RNF de la Entrega 1 pide medir esta característica.| |
-| Eficiencia de desempeño | Sí | Agrupa #46 (carga de páginas), #47 (respuesta a las acciones), #48 (crecimiento de usuarios) y #57 (actualización del mapa). Es clave en la apertura de taquilla de eventos masivos.  | [CAR-01] |
+| Eficiencia de desempeño | Sí | Agrupa #46 (carga de páginas), #47 (respuesta a las acciones), #48 (crecimiento de usuarios) y #57 (actualización del mapa). Es clave en la apertura de taquilla de eventos masivos.  | #98 |
 | Compatibilidad | No | Ningún RNF pide convivir o intercambiar información con otros sistemas. La integración con la pasarela de pagos se maneja como riesgo (RSG-02). | |
-| Usabilidad | Sí | Agrupa #51 (WCAG 2.1), #52 (SUS), #53 (satisfacción), #58 (elegir asiento sin ayuda) y #59 (etiqueta en asientos no disponibles). Es la característica con más RNF. | [CAR-04] |
-| Fiabilidad | Sí |  Agrupa #49 (disponibilidad del 99,9 % en horas pico), #56 (cero doble venta) y #60 (pagos exitosos al primer intento). Un fallo aquí significa dinero cobrado o entradas repetidas. | [CAR-02] |
-| Seguridad | Sí | Agrupa #50 (cifrado), #55 (enlace de recuperación), #61 (cero entradas duplicadas en el ingreso) y #62 (verificar propiedad antes de revender).  | [CAR-03] |
+| Usabilidad | Sí | Agrupa #51 (WCAG 2.1), #52 (SUS), #53 (satisfacción), #58 (elegir asiento sin ayuda) y #59 (etiqueta en asientos no disponibles). Es la característica con más RNF. | #101 |
+| Fiabilidad | Sí |  Agrupa #49 (disponibilidad del 99,9 % en horas pico), #56 (cero doble venta) y #60 (pagos exitosos al primer intento). Un fallo aquí significa dinero cobrado o entradas repetidas. | #99 |
+| Seguridad | Sí | Agrupa #50 (cifrado), #55 (enlace de recuperación), #61 (cero entradas duplicadas en el ingreso) y #62 (verificar propiedad antes de revender).  | #100 |
 | Mantenibilidad | No | Solo hay un RNF, #54 (una versión de mantenimiento al mes), que es más un protocolo que una propiedad del producto. Se prioriza las características con más RNF. | |
 | Portabilidad | No | Ningún RNF de la Entrega 1 la pide. | |
 
