@@ -11,8 +11,11 @@ Cada escenario indica el **actor** (de la Entrega 1, página [[02b-Actores]]), l
 | Escenario | Actor | Tarea | Condiciones |
 |---|---|---|---|
 | ESC-01 | Usuario final | Elegir asientos en el mapa visual, reservarlos (10 minutos) y pagar por la pasarela hasta recibir el QR| Celular o computador, apertura de taquilla de un evento con mucha demanda, la reserva expira a los 10 minutos |
-| ESC-02 | Usuario vendedor | Publicar una entrada en reventa, pasar la verificación antifraude y transferirla al comprador con un QR nuevo | Celular, días antes dek evento, la entrada debe ser válida y el QR anterior queda invalidado |
+| ESC-02 | Usuario vendedor | Publicar una entrada en reventa, pasar la verificación antifraude y transferirla al comprador con un QR nuevo | Celular, días antes del evento, la entrada debe ser válida y el QR anterior queda invalidado |
 | ESC-03 | Personal de control de acceso | Escanear el QR del asistente con la cámara del celular y validar el ingreso | Entrada del evento con fila de gente, poca luz, conexión a internet estable. |
+| ESC-04 | Organizador | Crear un evento, definir zonas y precios, y publicarlo | Computador, antes de abrir la venta, debe cargar el mapa de asientos del recinto |
+| ESC-05 | Usuario final | Recuperar la contraseña con el enlace de un solo uso | Celular o computador, el usuario no recuerda la clave, el enlace vence a los 15 min |
+| ESC-06 | Administrador | Revisar y bloquear una publicación de reventa sospechosa de fraude | Computador, después de una alerta del antifraude, debe actuar antes de que se concrete la venta |
 
 ## 2. Selección de características de calidad en uso
 
