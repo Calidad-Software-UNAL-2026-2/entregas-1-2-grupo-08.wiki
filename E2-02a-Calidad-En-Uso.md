@@ -10,9 +10,9 @@ Cada escenario indica el **actor** (de la Entrega 1, página [[02b-Actores]]), l
 
 | Escenario | Actor | Tarea | Condiciones |
 |---|---|---|---|
-| ESC-01 | | | |
-| ESC-02 | | | |
-| ESC-03 | | | |
+| ESC-01 | Usuario final | Elegir asientos en el mapa visual, reservarlos (10 minutos) y pagar por la pasarela hasta recibir el QR| Celular o computador, apertura de taquilla de un evento con mucha demanda, la reserva expira a los 10 minutos |
+| ESC-02 | Usuario vendedor | Publicar una entrada en reventa, pasar la verificación antifraude y transferirla al comprador con un QR nuevo | Celular, días antes dek evento, la entrada debe ser válida y el QR anterior queda invalidado |
+| ESC-03 | Personal de control de acceso | Escanear el QR del asistente con la cámara del celular y validar el ingreso | Entrada del evento con fila de gente, poca luz, conexión a internet estable. |
 
 ## 2. Selección de características de calidad en uso
 
