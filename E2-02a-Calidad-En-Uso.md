@@ -23,11 +23,11 @@ Seleccione **como mínimo tres (3)** de las cinco características, teniendo en 
 
 | Característica | ¿Se incluye? (Sí / No) | Justificación |
 |---|---|---|
-| Efectividad | | |
-| Eficiencia | | |
-| Satisfacción | | |
-| Ausencia de riesgo | | |
-| Cobertura del contexto | | |
+| Efectividad | Sí | En los escenarios el usuario tiene que lograr completar la tarea (comprar la entrada, revender, validar el QR, recuperar la clave). Si la tarea falla, el sistema no sirve para lo que se hizo. |
+| Eficiencia | Sí | Los RNF piden tiempos de respuesta bajos y alta concurrencia. La reserva de asientos dura solo 10 minutos y en la entrada del evento hay fila, entonces el tiempo de la tarea importa. |
+| Satisfacción | Sí | La compra y la reventa son voluntarias, y el usuario puede irse a otra plataforma si la experiencia es mala. El RNF de usabilidad pide una meta de satisfacción medible con SUS.|
+| Ausencia de riesgo | Sí | La plataforma maneja pagos y reventa de entradas, entonces hay riesgo económico para el comprador (fraude, QR duplicado). Es un riesgo identificado en el modelo verbal y su extensión. |
+| Cobertura del contexto | No | El sistema se usa solo en web y celular con internet, por parte de los actores ya definidos. No hay un requisito de operar en otros contextos (por ejemplo sin conexión) que haya que medir en esta entrega. |
 
 ## 3. Medidas de calidad en uso
 
