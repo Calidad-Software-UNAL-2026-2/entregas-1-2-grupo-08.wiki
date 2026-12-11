@@ -58,7 +58,7 @@ La Entrega 2 se trabaja en este mismo repositorio, en esta wiki y en el mismo Pr
 | 1 | Selección de características de producto | [[E2-01a-Seleccion-Caracteristicas]] | ✅ |
 | 1 | Características y medidas de producto | Issues `[CAR-XX]` y `[MED-XX]` + vista "Plan de Medición" del Project | ✅ |
 | 2 | Escenarios, selección de características y medidas de calidad en uso | [[E2-02a-Calidad-En-Uso]] | ✅ |
-| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ⬜ |
+| 3 | KPI de cada proceso crítico | Páginas `E2-03b-KPI-<Proceso>`, ... (molde: [[E2-03a-Molde-KPI-Proceso]]) | ✅ |
 | 4 | Un ciclo PDCA | [[E2-04a-Ciclo-PDCA]] | ⬜ |
 | 5 | Prácticas de mejora continua | [[E2-05a-Practicas-Mejora-Continua]] | ⬜ |
 | 6 | PMP actualizado con historial de revisiones | [[08a-PMP]] (la misma página de la Entrega 1) | ⬜ |
