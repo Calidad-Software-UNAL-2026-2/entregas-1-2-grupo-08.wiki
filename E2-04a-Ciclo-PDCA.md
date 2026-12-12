@@ -38,9 +38,8 @@
 
 ### 1.1 Diagrama de Ishikawa
 
-![Ishikawa — Proceso de Integración, bloque reserva + pagos](
 <img width="3120" height="1720" alt="ishikawa-integracion" src="https://github.com/user-attachments/assets/c6cbd41d-784c-4252-a9f7-505ba54ff1f6" />
-)
+
 
 | Categoría | Causa | Explicación |
 |---|---|---|
