@@ -39,4 +39,4 @@
   - [[E2‐03d‐KPI‐Validacion]]
 - Paso 4: [[E2-04a-Ciclo-PDCA]]
 - Paso 5: [[E2-05a-Practicas-Mejora-Continua]]
-- Paso 6: [[08a-PMP]] (actualizar sobre la misma página)
+- Paso 6: [[08a-PMP]] 
